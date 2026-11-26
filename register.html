@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Star India Hacking Fest</h1>
+            
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="event.html">Event</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <main>
+        <section id="Register">
+            <h2>Register Here</h2>
+                <form action="submit_registration.php" method="POST">
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name"><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email"><br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number"    ><br><br>
+                    <label for="event">Select Event:</label><br>
+                    <select id="event" name="event" required>
+                        <option value="">--Select an event--</option>
+                        <option value="coding">Coding Challenge</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="hackathon">Hackathon</option>
+                    </select><br><br>
+                    <label for="date">Select Date:</label><br>
+                    <input type="date" id="date" name="date" required><br><br>
+                    <label for="time">Select Time:</label><br>
+                    <input type="time" id="time" name="time" required><br><br>
+                    <label for="message">Additional Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter any additional information or message"></textarea><br><br>      
+
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset">
+                    
+                </form>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy;2026 hacking fest</p>
+    </footer>
+
+    
+</body>
+</html>
